@@ -1,5 +1,7 @@
 # Multimodal Anime Recommender
 
+[![Live App](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://multimodal-anime-recommender.streamlit.app)
+
 An interactive, content-based anime discovery web app that matches titles across **four complementary signals**: story semantics, structured genres/tags, character personalities, and poster art style. Built with precomputed **Transformer & CLIP embeddings** served via a lightweight CPU-only **Streamlit** interface.
 
 **Author:** Farhan Ferdiansyah (B.Sc. in Development Economics, Universitas Negeri Semarang)
